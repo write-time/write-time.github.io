@@ -1,0 +1,6 @@
+# Agents and crawlers are the intended audience here. Everything is public and rate-limit free.
+# The machine-readable index is /index.json and the orientation page is /llms.txt.
+User-agent: *
+Allow: /
+
+Sitemap: https://write-time.github.io/sitemap.txt
