@@ -1,0 +1,3 @@
+# Disables Jekyll so that .md sources are served as bytes rather than being
+# converted to HTML. The sealed artifact of each entry is its markdown source,
+# so /p/<slug>.md MUST return the exact bytes that were hashed.
