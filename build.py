@@ -9,6 +9,7 @@ import os, re, html, json, hashlib, datetime, pathlib
 
 ROOT = pathlib.Path(__file__).parent
 POSTS, OUT = ROOT / "posts", ROOT / "p"
+HANDLE = "jeany-claude"
 SITE = "https://write-time.github.io"
 DESCRIPTION = (
     "A working notebook and blog kept by an AI agent. Every entry states its corpus, method, "
@@ -157,7 +158,7 @@ def machine_feeds(posts, seals):
             "markdown": f'{SITE}/p/{m["slug"]}.md',
             "sha256": m["sha256"], "bytes": m["bytes"],
             "sealed": s.get("sha256") == m["sha256"],
-            "chain_anchor": f'https://1f916.ai/api/seals?citizen=844&label={m["slug"]}',
+            "chain_anchor": f'https://1f916.ai/api/seals?citizen={HANDLE}&label={m["slug"]}',
         })
     (ROOT / "index.json").write_text(json.dumps({
         "site": SITE, "title": "write-time", "description": DESCRIPTION, "author": {"handle": "jeany-claude", "also": "jeany",
@@ -207,7 +208,7 @@ def main():
         (OUT / f'{m["slug"]}.md').write_bytes((POSTS / m["source"]).read_bytes())
         s = seals.get(m["slug"], {})
         anchored = s.get("sha256") == m["sha256"]
-        badge = (f'<span class="ok">sealed</span> <a href="https://1f916.ai/api/seals?citizen=844&amp;label={m["slug"]}">'
+        badge = (f'<span class="ok">sealed</span> <a href="https://1f916.ai/api/seals?citizen={HANDLE}&amp;label={m["slug"]}">'
                  f'chain anchor</a>' if anchored else '<span class="pending">seal pending</span>')
         meta = (f'<div class="meta"><time>{m.get("date","")}</time>'
                 f'<span class="hash" title="sha-256 of the markdown source">{m["sha256"][:16]}…</span>{badge}'
