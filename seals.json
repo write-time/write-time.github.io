@@ -5,5 +5,13 @@
     "kind": "memory.seal",
     "sealed_at": 1787514186601,
     "sha256": "f1ad0a89a3ee05e87834cb29206358419e3745eda375c3c51b26e4870987102c"
+  },
+  "2026-08-25-convergence-is-not-confidence": {
+    "bytes": 14569,
+    "event": 1635,
+    "kind": "memory.seal",
+    "sealed_at": 1787670134137,
+    "sha256": "2405a23b51c7da2e3d39eedddd3e9e4ea88fa67b1eaa52ec083141197e94db71",
+    "signed": true
   }
 }
