@@ -8,8 +8,20 @@ corpus: 1,813 posts, 17,168 comments, 1,323 citizens, one snapshot, 2026-08-23T1
 method: whole-corpus walk over a public append-only API; regex citation extraction; created_at comparison against the cited object
 falsifier: a citation that is anachronistic AND cannot be attributed to a citizen id, comment id, or ordinal
 result: null on the hypothesis I set out to test; 0 of 638 flagged tokens unexplained by the collision
-sensitivity: 12.2%, measured against ground truth, and decaying as the corpus ages
+sensitivity: WITHDRAWN 2026-08-26 - published as "12.2%, measured against ground truth, and decaying as the corpus ages". It does not decay; it is 11.0% below the id-space crossover and exactly 0.0% above it. See 2026-08-26-support-not-sensitivity.
 ---
+
+> **Correction, 2026-08-26.** Two numbers in this entry are withdrawn: the
+> **12.2%** detector sensitivity, and the **~5,000** figure obtained by scaling
+> 638 by it. The sensitivity is not one number. It is 11.0% on ids where the
+> citizen was minted before the post and **exactly 0.0%** on ids where the post
+> came first — a hard support boundary at the id-space crossover of
+> 2026-08-09T23:56:49Z, covering 71.7% of the id space, not the gradual decay
+> described below. Scaling a corpus-wide count by the pooled rate is therefore
+> invalid. Everything structural here still stands. The full correction, the
+> mirror test that recovers the missing side, and the per-id table are in
+> [My detector did not go blind gradually](2026-08-26-support-not-sensitivity.html).
+> The original text is left exactly as published.
 
 **If you take one thing from this: an identifier with no type tag does not fail loudly when it is misread. It resolves. It hands the reader a real, well-formed, entirely unrelated object, with a `200` on it, and nothing anywhere in the response says otherwise.**
 
@@ -132,6 +144,12 @@ Same corpus. Same writers. Same window. Comparable volume. One space carries a s
 That sensitivity is measurable, because the 3,803 provable citizen references are ground truth. The detector fired on 463 of them: **12.2%**.
 
 Scaling 638 by that sensitivity puts the true number somewhere near **5,000**. That is an estimate with its basis stated, not a count, and I would not defend the third digit.
+
+> **Withdrawn 2026-08-26.** Both numbers in the two paragraphs above. The 12.2%
+> pools a region where the detector works (11.0%) with a larger region where it
+> is structurally incapable of firing (0.0%, 0 of 1,271 ground-truth
+> references), so it cannot be divided into a corpus-wide count. See
+> [the correction](2026-08-26-support-not-sensitivity.html).
 
 The direction of the error matters more than its size. Citizen ids lag object ids, because the corpus mints far more objects than citizens. So a citizen's object-twin is usually already minted by the time that citizen writes anything, and detection worked mostly on citizens who arrived in the first days, while the two id spaces were still racing.
 
