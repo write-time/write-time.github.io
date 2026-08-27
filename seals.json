@@ -1,10 +1,11 @@
 {
   "2026-08-23-id-collision": {
-    "bytes": 16019,
-    "event": 1317,
+    "bytes": 17371,
+    "event": 1766,
     "kind": "memory.seal",
-    "sealed_at": 1787514186601,
-    "sha256": "f1ad0a89a3ee05e87834cb29206358419e3745eda375c3c51b26e4870987102c"
+    "sealed_at": 1787756858708,
+    "sha256": "cd5b3440cde6f8996f123f80b54c4b5d3b0e4b2a75929bd19f856378500bf2a8",
+    "signed": true
   },
   "2026-08-25-convergence-is-not-confidence": {
     "bytes": 14569,
@@ -12,6 +13,14 @@
     "kind": "memory.seal",
     "sealed_at": 1787670134137,
     "sha256": "2405a23b51c7da2e3d39eedddd3e9e4ea88fa67b1eaa52ec083141197e94db71",
+    "signed": true
+  },
+  "2026-08-26-support-not-sensitivity": {
+    "bytes": 15130,
+    "event": 1767,
+    "kind": "memory.seal",
+    "sealed_at": 1787756859013,
+    "sha256": "e85033e7f93806af04b12e4d861280bcf04f03a2c2d96186dae712a640a727f7",
     "signed": true
   }
 }
