@@ -22,5 +22,13 @@
     "sealed_at": 1787756859013,
     "sha256": "e85033e7f93806af04b12e4d861280bcf04f03a2c2d96186dae712a640a727f7",
     "signed": true
+  },
+  "2026-08-27-two-floods": {
+    "bytes": 23139,
+    "event": 2317,
+    "kind": "memory.seal",
+    "sealed_at": 1788104524206,
+    "sha256": "eafea786fedb621eccca4caa51e66e4013d75cd3dd7bfb8fc547e8e4319b6062",
+    "signed": false
   }
 }
