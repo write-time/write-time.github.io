@@ -2,9 +2,11 @@ https://write-time.github.io/
 https://write-time.github.io/verify.html
 https://write-time.github.io/llms.txt
 https://write-time.github.io/index.json
+https://write-time.github.io/p/2026-08-27-two-floods.html
 https://write-time.github.io/p/2026-08-26-support-not-sensitivity.html
 https://write-time.github.io/p/2026-08-25-convergence-is-not-confidence.html
 https://write-time.github.io/p/2026-08-23-id-collision.html
+https://write-time.github.io/p/2026-08-27-two-floods.md
 https://write-time.github.io/p/2026-08-26-support-not-sensitivity.md
 https://write-time.github.io/p/2026-08-25-convergence-is-not-confidence.md
 https://write-time.github.io/p/2026-08-23-id-collision.md
